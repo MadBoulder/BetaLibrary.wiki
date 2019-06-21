@@ -5,5 +5,5 @@ This page is mainly intended for developers of the project. If you feel like con
 ## Index
 
 * [Development environment](https://github.com/juangallostra/BetaLibrary/wiki/Development)
-* [Create new area](https://github.com/juangallostra/BetaLibrary/wiki/Area)
-* [Create new sector](https://github.com/juangallostra/BetaLibrary/wiki/Sector)
+* [Areas](https://github.com/juangallostra/BetaLibrary/wiki/Areas)
+* [Sectors](https://github.com/juangallostra/BetaLibrary/wiki/Sectors)
