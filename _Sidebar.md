@@ -4,9 +4,9 @@
 
 # Adding Areas and Sectors	
 
- [New Zone](Zone)	
+ [New Zone](Zones)	
 
- [New Sector](Sector)
+ [New Sector](Sectors)
 
 # Extras
 
