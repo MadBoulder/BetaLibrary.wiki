@@ -116,7 +116,9 @@ Finally, to generate the pages of the new zone so that they are listed in the we
 
 1. Run `$ python generate_templates.py` to add the new zone to the general zone's map and to create the new zone's map.
 2. Run `$ python generate_pages.py` to generate the page of the new zone
-3. Add a link to the new zone in the file [`zones_list.html`](https://github.com/MadBoulder/BetaLibrary/blob/master/templates/zones_list.html). The entry should look like*: ```html
+3. Add a link to the new zone in the file [`zones_list.html`](https://github.com/MadBoulder/BetaLibrary/blob/master/templates/zones_list.html). The entry should look like*: 
+
+```html
 <p>&bull;<a href="/NEW_ZONE_NAME"> Zone Name</a></p>
 ```
 
