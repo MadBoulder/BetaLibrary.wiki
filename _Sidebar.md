@@ -1,7 +1,13 @@
 # Development	
+
  [Environment Setup](Development)
 
-# Adding Areas or Sectors	
- [New Area](Area)	
+# Adding Areas and Sectors	
+
+ [New Zone](Zone)	
 
  [New Sector](Sector)
+
+# Extras
+
+ [Translations](Translations)
